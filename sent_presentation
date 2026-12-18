@@ -1,0 +1,32 @@
+System tolerujący uszkodzenia czujników lub błędy obliczeniowe z głosowaniem 
+(temat nr 10)
+
+nid-g01-Kozłowski-Marchut-Miękisiak
+Kozłowski Oskar, 294341
+Marchut Dawid, 293402
+Miękisiak Adam, 293471
+
+Po co nam taki system?
+
+-Zakładamy, że mamy system krytyczny – 
+ taki, w którym wystąpienie uszkodzenia lub błędu 
+ może doprowadzić do niebezpiecznego zachowania.
+-Chcemy więc mieć pewność, że wystąpienie:
+ uszkodzenia, błędu albo po prostu szumu 
+ nie spowoduje awarii systemu
+-Jednak żaden pojedynczy element nie jest niezawodny
+-Dlatego musimy je powielić
+
+Jak wyznaczyć wynik?
+
+-Jest wiele źródeł informacji (czujniki, kanały obliczeń)
+-Jednak chcemy mieć tylko ten wiarygodny wynik 
+-Dlatego musimy w jakiś sposób go wyznaczyć
+-Robimy to przez głosowanie
+-Używamy jednostki głosującej albo używając algorytmu głosującego
+
+Schemat naszej realizacji
+
+@schemat,ukladu.drawio.png
+
+
